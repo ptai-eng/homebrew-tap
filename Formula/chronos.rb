@@ -7,7 +7,7 @@ class Chronos < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/ptai-eng/chronos-agent/releases/download/v#{version}/chronos-macos-arm64.tar.gz"
-      sha256 "PENDING_MACOS_BUILD"
+      sha256 "c48a2236bf4331c41fd4fa8b80405811efa8d4d973d9ad2f23aef1e77a3ade63"
     end
   end
 
