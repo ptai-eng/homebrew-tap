@@ -1,20 +1,20 @@
 class Chronos < Formula
   desc "Single-binary Rust MCP server & CLI for 5D Code Graph, AST editing, and blast-radius gating"
   homepage "https://github.com/ptai-eng/chronos-agent"
-  version "1.9.0"
+  version "1.10.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/ptai-eng/chronos-agent/releases/download/v#{version}/chronos-macos-arm64.tar.gz"
-      sha256 "c7123737b55ef31ecb4d8a37fb09f0a5475740719a2b5869d5e544ec2c0bd5dd"
+      sha256 "48d0a2fc9720de8c2a44f6f6e1732894f5a12a76fce57cd4bd9a5ed6bc139d15"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/ptai-eng/chronos-agent/releases/download/v#{version}/chronos-linux-x64.tar.gz"
-      sha256 "2e426cffbec4279e7170cfa15153dd864d6ade93ceb034d1d7de8e93a48f36a9"
+      sha256 "f95b8f32fef4c53e9afb235ab6898cc01bd6759d10388d13a8ac6550a1984d06"
     end
   end
 
